@@ -1,0 +1,11 @@
+# Core Comfy CLI / ComfyUI manager
+comfy-cli==1.7.1
+
+# For downloading models during image build with hf_hub_download
+huggingface-hub==0.36.0
+
+# Common image dependency used by parts of the ComfyUI ecosystem
+Pillow>=10.0.0
+
+# Load local .env configuration when running modal commands
+python-dotenv>=1.0.1
